@@ -1,15 +1,11 @@
-import re 
 
-str="I like regular expressions"
+  import re
 
+text = "I like regular expressions"
+k = re.sub("s", "x", text)
 
-k=re.sub("s","x",str)
-
-print ("Our string after the repacement of s with  x")
-
+print("Our string after the replacement of s with x")
 print(k)
-   
-  
  
      
 	
