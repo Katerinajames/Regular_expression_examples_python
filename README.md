@@ -81,7 +81,18 @@ This script replaces every occurrence of the letter **"s"** with the letter **"x
 
 - Python 3.x (no external packages required)
 
+# Searching for a Word with Regular Expressions ( search_function.py)
 
+A simple Python example that demonstrates how to search for a specific word in a string using the `re` module.
+
+## Description
+
+This script searches for the word **"is"** inside the string `"Python is a fascinating programming language"` using `re.search()`.  
+If the word is found, it prints the matched text. Otherwise, it displays a message saying the word was not found.
+
+## Requirements
+
+- Python 3.x (no external packages required)
 
 
 
