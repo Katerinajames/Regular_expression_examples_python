@@ -94,7 +94,17 @@ If the word is found, it prints the matched text. Otherwise, it displays a messa
 
 - Python 3.x (no external packages required)
 
+# Splitting a String with Regular Expressions ( split_function.py)
 
+A simple Python example that demonstrates how to split a string using the `re` module.
+
+## Description
+
+This script attempts to split the string `"Hello	there"` (which contains a tab character) using `re.split()`.
+
+## Requirements
+
+- Python 3.x (no external packages required)
 
 
 
