@@ -52,3 +52,20 @@ This script searches for the letter **"I"** at the beginning of the string `"I l
 
 - Python 3.6 or higher (recommended)
 
+# Regex Word Match Example   (metacharacters_restrict_matches2.py)
+
+A simple Python script that demonstrates how to use regular expressions (`re` module) to check if a specific word appears at the end of a string.
+
+## Description
+
+The script searches for the word `"task"` at the end of the given string using the regular expression pattern `task$`.
+
+- If a match is found, it prints the matched word.
+- 
+- If no match is found, it prints a message indicating there is no match.
+
+## Requirements
+
+- Python 3.6 or higher (recommended)
+
+
