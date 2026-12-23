@@ -1,15 +1,14 @@
-import re 
 
-str=input("Enter a string:\t")
+	import re
 
-print("The string you have just entered is :%s"%(str))
+text = input("Enter a string:\t")
 
-if re.fullmatch("[A-Z][a-z]*", str):
-	print("The string is valid")
+print(f"The string you have just entered is: {text}")
+
+if re.fullmatch(r"[A-Z][a-z]*", text):
+    print("The string is valid")
 else:
-     print("The string is not  valid")
-   
-	  
+    print("The string is not valid")  
  
      
 	
