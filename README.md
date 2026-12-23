@@ -69,3 +69,22 @@ The script searches for the word `"task"` at the end of the given string using t
 - Python 3.6 or higher (recommended)
 
 
+# String Replacement with Regular Expressions  ( replace_srings2.py)
+
+A simple Python example that demonstrates how to replace characters in a string using the `re` module.
+
+## Description
+
+This script replaces every occurrence of the letter **"s"** with the letter **"x"** in the string `"I like regular expressions"` using `re.sub()`.
+
+## Requirements
+
+- Python 3.x (no external packages required)
+
+
+
+
+
+
+
+
