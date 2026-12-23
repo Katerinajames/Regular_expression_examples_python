@@ -1,12 +1,10 @@
-import re 
+import re
 
-string="Programming can be an  extremely challenging task"
+string = "Programming can be an extremely challenging task"
 
-result=re.search("task$",string)
-	 
+result = re.search(r"task$", string)
+
 if result:
-	 
-	 print ("The  word that matches our regular expression is %s" %(result.group()) )
-
+    print("The word that matches our regular expression is %s" % result.group())
 else:
-	print ("There is no match")	
+    print("There is no match")
