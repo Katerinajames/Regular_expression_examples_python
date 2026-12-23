@@ -106,6 +106,17 @@ This script attempts to split the string `"Hello	there"` (which contains a tab c
 
 - Python 3.x (no external packages required)
 
+# Validating a 5-Digit Number with Regular Expressions (validating_a_zipcode.py)
 
+A simple Python example that checks whether a string consists of exactly 5 digits using the `re` module.
+
+## Description
+
+This script uses `re.fullmatch()` to verify if the string `"23458"` contains **exactly 5 digits**.  
+If it matches, it prints `"It is valid"`. Otherwise, it prints `"It is not valid"`.
+
+## Requirements
+
+- Python 3.x (no external packages required)
 
 
