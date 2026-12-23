@@ -1,11 +1,11 @@
-import re 
 
-str="Python is a fascinating programming language"
+import re
 
-result=re.search("is", str)
+text = "Python is a fascinating programming language"
+
+result = re.search(r"\bis\b", text)   # \b = word boundary (ολόκληρη λέξη)
 
 if result:
-       print(result.group())
+    print(result.group())
 else:
-	 print ("The specific word was not found")    
-	
+    print("The specific word was not found")
