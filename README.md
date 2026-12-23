@@ -30,11 +30,7 @@ The program asks the user to enter a string and checks if it follows these rules
 - Python 3.x
 - No external libraries required (only uses the built-in `re` module)
 
-## How to Run
+# Simple Regex Example with `re.findall` ( function_find_all.py)
 
-1. Save the code in a file named `custom_character_classes.py`
-2. Open a terminal and navigate to the folder containing the file
-3. Run the script:
-
-```bash
-python string_validator.py
+## Description
+This is a basic Python example that demonstrates how to use the `re` module to find all occurrences of a specific substring in a string.
