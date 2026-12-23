@@ -34,3 +34,21 @@ The program asks the user to enter a string and checks if it follows these rules
 
 ## Description
 This is a basic Python example that demonstrates how to use the `re` module to find all occurrences of a specific substring in a string.
+
+
+# Simple Regular Expression Search Example (metacharacters_restrict_matches.py)
+
+A small Python script that demonstrates how to use the `re` module to check if a string starts with a specific character.
+
+## Description
+
+This script searches for the letter **"I"** at the beginning of the string `"I like maths"` using a regular expression.
+
+- Pattern used: `^I`
+  - `^` → means "start of the string"
+  - `I` → the character to match
+
+## Requirements
+
+- Python 3.6 or higher (recommended)
+
